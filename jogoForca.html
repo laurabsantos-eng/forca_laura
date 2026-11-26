@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Forca</title>
+    <link rel="stylesheet" href="jogo.css">
+</head>
+<body>
+  <div class="boxJogo">
+    <h1>JOGO DA FORCA</h1>
+
+
+    <div id="forca">
+    <div id="base"></div>
+    <div id="haste"></div>
+    <div id="topo"></div>
+    <div id="corda"></div>
+
+
+    <div id="cabeca"></div>
+    <div id="corpo"></div>
+    <div id="bracoE"></div>
+    <div id="bracoD"></div>
+    <div id="pernaE"></div>
+    <div id="pernaD"></div>
+    </div>
+
+
+    <button id="btn-palavra">Sortear Palavra</button>
+
+
+    <p>Tentativas: <span id="tentativas">6</span></p>
+    <p>Letras inválidas: <span id="descartados"></span></p>
+    <p>palavra <strong id="icons"></strong></p>
+
+
+    <input type="text" id="digitar" maxlength="1" placeholder="coloque a letra">
+    <button id="btnTestar">Testar</button>
+
+    <button id="btnReset">Resetar</button>
+
+
+    <div id="status"></div>
+  </div>
+
+
+  <script src="forca.js"></script>
+</body>
+</html>
